@@ -2731,3 +2731,76 @@ a.insta-button:hover {
 	border: 1px solid #f2f2f2;
 }
 
+/* ===== Straps We Recommend (category pages) ===== */
+#strap-picks{padding:3.5rem 20px;background:#e6e9ed;border-bottom:1px solid #eceef2}
+.strap-picks h2{font-size:26px;color:#1d2d35;margin:0 0 .4rem}
+.strap-picks-sub{color:#556978;margin:0 0 1.75rem;line-height:1.5}
+.strap-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.strap-card{position:relative;background:#fff;border-radius:10px;box-shadow:0 .125rem .25rem rgba(0,0,0,.075);display:flex;flex-direction:column;transition:.25s}
+.strap-card:hover{transform:translateY(-2px);box-shadow:0 .75rem .75rem .0375rem rgba(0,0,0,.075)}
+.strap-photo{display:block;position:relative;overflow:hidden;aspect-ratio:4/3}
+.strap-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.strap-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.strap-brand{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a8b97;margin:0 0 4px}
+.strap-name{font-size:17px;font-weight:600;color:#1d2d35;margin:0 0 10px;line-height:1.3}
+.strap-comment{font-size:14px;color:#4b606c;line-height:1.5;margin:0 0 16px;flex:1}
+.strap-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #eceef2;padding-top:12px}
+.strap-price{font-weight:700;color:#1d2d35;font-size:15px;white-space:nowrap}
+a.strap-link{font-size:13px;font-weight:600;color:#fff;background:#1b2a4e;padding:7px 12px;border-radius:6px;text-decoration:none;white-space:nowrap}
+a.strap-link:hover{background:#2b3f70}
+@media (max-width:900px){.strap-row{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.strap-picks .strap-row{grid-template-columns:1fr;gap:28px}}
+
+/* ===== Two-tier store directory ===== */
+.tier-title{font-size:20px;font-weight:600;color:#1d2d35;margin:2.5rem 0 .25rem}
+.tier-note{font-size:14px;color:#556978}
+.rec-card{border:1.5px solid #f1d171}
+.rec-badge{position:absolute;top:-11px;left:20px;background:#f1d171;color:#1d2d35;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:20px;z-index:1}
+.rec-feature{display:flex;gap:16px;align-items:center;margin:0 20px 20px;padding:12px;background:#fbf4dd;border-radius:8px}
+.rec-feature img{width:110px;height:82px;object-fit:cover;border-radius:6px;flex:none}
+.rec-feature p{font-size:14px;color:#333;margin:0;line-height:1.45}
+.rec-label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#e29218;font-weight:700;margin-bottom:2px}
+.no-match{font-size:15px;color:#556978;padding:1.5rem 0}
+@media (max-width:500px){.rec-feature img{width:84px;height:64px}}
+/* Strap cards: clickable title, 3- and 2-card rows */
+.strap-name a{color:inherit;text-decoration:none}
+.strap-name a:hover{opacity:0.7}
+.strap-row + .strap-row{margin-top:28px}
+.strap-row-3{grid-template-columns:repeat(3,1fr);gap:24px}
+.strap-row-3 .strap-photo{aspect-ratio:3/2}
+.strap-row-3 .strap-body{padding:20px 22px 22px}
+.strap-row-3 .strap-name{font-size:19px}
+.strap-row-3 .strap-comment{font-size:14px}
+.strap-row-2{grid-template-columns:repeat(2,1fr);gap:24px}
+.strap-row-2 .strap-card{flex-direction:row}
+.strap-row-2 .strap-photo{flex:0 0 44%;aspect-ratio:auto;min-height:300px}
+.strap-row-2 .strap-body{padding:22px 24px}
+.strap-row-2 .strap-name{font-size:20px}
+.strap-row-2 .strap-comment{font-size:14px;flex:0 0 auto}
+.strap-specs{list-style:none;margin:0;padding:0;font-size:13px;color:#4b606c;flex:1}
+.strap-specs li{display:flex;justify-content:space-between;gap:12px;text-align:right;padding:10px 0;border-bottom:1px dashed #e4e7ec}
+.strap-specs li:last-child{border-bottom:0;padding-bottom:0}
+.strap-specs span{color:#4b606c;text-transform:uppercase;white-space:nowrap}
+@media (max-width:900px){.strap-row-3{grid-template-columns:repeat(2,1fr)}.strap-row-2{grid-template-columns:1fr}}
+@media (max-width:560px){.strap-row-2 .strap-card{flex-direction:column}.strap-row-2 .strap-photo{aspect-ratio:4/3;min-height:0;flex:none}}
+/* Align blue price box and strap picks with the "Why we love them?" text (2rem inset) */
+@media only screen and (min-width:751px){.pricing{justify-content:space-between;padding-left:2rem;padding-right:2rem}.strap-picks{padding:0 2rem}}
+.strap-row-3 .strap-specs{flex:none;margin:0}
+.strap-photo img{transition:opacity .25s}
+.strap-card:hover .strap-photo img{opacity:0.8}
+.strap-photo{border-radius:10px 10px 0 0}
+.strap-row-2 .strap-photo{border-radius:10px 0 0 10px}
+.strap-badge{position:absolute;top:-11px;left:20px;z-index:1;background:#f1d171;color:#1d2d35;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:20px}
+@media (max-width:560px){.strap-row-2 .strap-photo{border-radius:10px 10px 0 0}}
+/* Hero buttons: second category-jump with white background */
+span.category-jump + span.category-jump{margin-left:8px}
+span.category-jump.category-jump-white{background:#fff}
+span.category-jump.category-jump-white a{color:#5970bd}
+@media only screen and (min-width:751px){#strap-picks{scroll-margin-top:60px}}
+.rec-card .card-top{padding-top:30px}
+.card-content .rec-feature{margin:20px 0 0}
+@media only screen and (min-width:751px){.card-content .rec-feature{margin:20px 40px 0 0;padding:15px 12px}}
+.rec-card{position:relative}
+/* all.html badge types */
+.rec-cf .rec-badge{background:#dbe7fb;color:#1d3f8f}
+.rec-cf{border-color:#b9cdf3}
