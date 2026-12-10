@@ -462,14 +462,14 @@ span.category-jump.category-jump-white a{color:#5970bd}
 .review-card-photo{display:block;flex:0 0 180px;width:180px;height:120px;overflow:hidden}
 .review-card-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
 .review-card:hover .review-card-photo img{opacity:0.8}
-.review-card-body{display:flex;align-items:center;gap:14px;padding:12px 20px;min-width:0;flex:0 0 52%}
+.review-card-body{display:flex;align-items:center;gap:20px;padding:12px 20px;min-width:0;flex:0 0 52%}
 .review-card-body .score-number{flex:none;margin-right:0}
 .review-card-title{font-size:18px;font-weight:600;line-height:1.3;margin:0;color:#1d2d35}
 .review-card-title a{color:#1d2d35;text-decoration:none}
 .review-card-title a::after{content:"";position:absolute;inset:0;z-index:1}
 .review-card a:hover{opacity:0.8}
 .reviewed-grid .review-card-punch{flex:1;min-width:0;margin:0;padding:6px 24px;border-left:1px solid #eceef2;font-size:15px;color:#4b606c;line-height:1.5}
-@media (max-width:760px){.review-card{display:grid;grid-template-columns:minmax(0,1fr) 180px;grid-template-areas:"body photo" "punch photo";align-items:stretch}.review-card-body{grid-area:body;align-self:center}.review-card-photo{grid-area:photo;width:100%;height:100%;min-height:100px}.reviewed-grid .review-card-punch{grid-area:punch;border-left:0;border-top:1px solid #eceef2;padding:10px 14px}}
-@media (max-width:560px){.review-card{grid-template-columns:minmax(0,1fr) 130px}.review-card-photo{min-height:80px}.review-card-body{padding:10px 14px;gap:10px}.review-card-title{font-size:16px}}
+@media (max-width:760px){.review-card{display:grid;grid-template-columns:180px minmax(0,1fr) auto;grid-template-areas:"photo title score" "photo punch punch";align-items:stretch}.review-card-body{display:contents}.review-card-photo{grid-area:photo;width:100%;height:100%;min-height:100px}.review-card-title{grid-area:title;align-self:center;padding:14px 12px 14px 16px}.review-card-body .score-number{grid-area:score;align-self:center;margin:0 16px 0 0}.reviewed-grid .review-card-punch{grid-area:punch;border-left:0;border-top:1px solid #eceef2;padding:10px 16px}}
+@media (max-width:560px){.review-card{grid-template-columns:130px minmax(0,1fr) auto}.review-card-photo{min-height:80px}.review-card-title{font-size:16px;padding:12px 10px 12px 12px}.review-card-body .score-number{margin-right:12px}.reviewed-grid .review-card-punch{padding:10px 12px}}
 @media only screen and (min-width:751px){#reviewed-straps{scroll-margin-top:60px}}
 

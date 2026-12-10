@@ -159,7 +159,26 @@
 	<h1>Reviews</h1>
 	<p class="subheading">The best watch straps, replacement bands and bracelets tried and tested by our team in real-world use.</p>
 	</div>
-	</section>	
+	</section>
+	<section id="review-filters" class="white-bg border-top">
+	<div class="review-filters-inner">
+	<div class="ui-group">
+	<h3>Strap type</h3>
+	<div class="button-group" role="group" aria-label="Filter reviews by strap type">
+		<button class="button is-checked" data-review-filter="" data-lta-event="reviews filter all">All</button>
+		<button class="button" data-review-filter="leather" data-lta-event="reviews filter leather">Leather</button>
+		<button class="button" data-review-filter="rubber" data-lta-event="reviews filter rubber">Rubber</button>
+		<button class="button" data-review-filter="pass-through" data-lta-event="reviews filter pass-through">Pass-through</button>
+		<button class="button" data-review-filter="canvas" data-lta-event="reviews filter canvas">Canvas</button>
+		<button class="button" data-review-filter="metal" data-lta-event="reviews filter metal">Metal</button>
+		<button class="button" data-review-filter="sailcloth" data-lta-event="reviews filter sailcloth">Sailcloth</button>
+		<button class="button" data-review-filter="perlon" data-lta-event="reviews filter perlon">Perlon</button>
+		<button class="button" data-review-filter="elastic" data-lta-event="reviews filter elastic">Elastic</button>
+		<button class="button" data-review-filter="custom" data-lta-event="reviews filter custom">Custom</button>
+	</div>
+	</div>
+	</div>
+	</section>
 
 		<div class="all reviews-list">
 
@@ -300,7 +319,7 @@
 			<p class="review-card-punch">Way more comfortable than nylon</p>
 			</article>
 
-			<article class="review-card" data-labels="pass-through rubber rubber-pass-through handmade">
+			<article class="review-card" data-labels="pass-through rubber rubber-pass-through handmade custom">
 			<a class="review-card-photo" data-lta-event="reviews page review r014" href="r014"><img src="images/th-r014.jpg" loading="lazy" alt="Rubber Nato Strap by Yellow Dog Watch Straps" /></a>
 			<div class="review-card-body">
 			<div class="score-number">90</div>
@@ -430,6 +449,7 @@
 			<p class="small">Copyright &copy; 2026 - All rights reserved</p>
 		</footer>
 
-	</body>
+	<script>"use strict";document.addEventListener("DOMContentLoaded",function(){var btns=document.querySelectorAll("[data-review-filter]"),cards=document.querySelectorAll(".reviews-list .review-card");btns.forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-review-filter");btns.forEach(function(x){x.classList.toggle("is-checked",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});cards.forEach(function(c){var l=(c.getAttribute("data-labels")||"").split(" ");c.style.display=(!k||l.indexOf(k)>-1)?"":"none"})})})});</script>
+</body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>
 	</html>
