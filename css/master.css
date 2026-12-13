@@ -2836,3 +2836,5 @@ span.category-jump.category-jump-white a{color:#5970bd}
 @media (max-width:560px){.strap-row-2 .strap-photo{flex:none;aspect-ratio:4/3}}
 /* Strap specs always sit at the bottom of the card */
 .strap-card .strap-specs{flex:none;margin-top:auto}
+/* Keep card badges and full-card links inside their own layer so they never cover the main menu dropdown */
+.strap-row,.reviewed-grid,.rec-grid{isolation:isolate}
