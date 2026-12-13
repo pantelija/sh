@@ -73,9 +73,9 @@ img.for-b-image{border-radius:0}
 dd span{font-size:11px;text-transform:uppercase;font-weight:bold;color:#72531E;padding:2px 12px;background:#FFC767;border-radius:10px;margin-left:3px;position:relative;top:-3px}
 .pb0{padding-bottom:0}
 .cena-teksta{color:#265adc}
-.pricing{display:flex;flex-direction:row;align-items:center;justify-content:space-evenly;padding:4rem 30px}
-.pricing h2{margin:0;color:#fff;font-size:30px;line-height:1.3;width:40%}
-.pricing p{color:#abbcd5;width:50%;line-height:1.5}
+.pricing{display:flex;flex-direction:row;align-items:center;justify-content:space-evenly;padding:3rem 30px}
+.pricing h2{margin:0;color:#fff;font-size:26px;line-height:1.3;width:35%}
+.pricing p{color:#abbcd5;width:60%;line-height:1.5}
 .about-icons{display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:4rem 30px}
 .about-icons h2{margin:0;color:#fff;font-size:35px;line-height:1}
 .about-icons p{color:#abbcd5;line-height:1.5}
@@ -414,7 +414,7 @@ a.strap-link:hover{background:#2b3f70}
 .strap-name a:hover{opacity:0.7}
 .strap-row + .strap-row{margin-top:28px}
 .strap-row-3{grid-template-columns:repeat(3,1fr);gap:24px}
-.strap-row-3 .strap-photo{aspect-ratio:3/2}
+.strap-row-3 .strap-photo{aspect-ratio:4/3}
 .strap-row-3 .strap-body{padding:20px 22px 22px}
 .strap-row-3 .strap-name{font-size:19px}
 .strap-row-3 .strap-comment{font-size:14px}
@@ -431,7 +431,7 @@ a.strap-link:hover{background:#2b3f70}
 @media (max-width:900px){.strap-row-3{grid-template-columns:repeat(2,1fr)}.strap-row-2{grid-template-columns:1fr}}
 @media (max-width:560px){.strap-row-2 .strap-card{flex-direction:column}.strap-row-2 .strap-photo{aspect-ratio:4/3;min-height:0;flex:none}}
 /* Align blue price box and strap picks with the "Why we love them?" text (2rem inset) */
-@media only screen and (min-width:751px){.pricing{justify-content:space-between;padding-left:2rem;padding-right:2rem}.strap-picks{padding:0 2rem}}
+@media only screen and (min-width:751px){.pricing{justify-content:space-between;padding-left:2rem;padding-right:2rem}#pricing{padding-left:20px;padding-right:20px}.strap-picks{padding:0 2rem}}
 .strap-row-3 .strap-specs{flex:none;margin:0}
 .strap-photo img{transition:opacity .25s}
 .strap-card:hover .strap-photo img{opacity:0.8}
@@ -473,3 +473,13 @@ span.category-jump.category-jump-white a{color:#5970bd}
 @media (max-width:560px){.review-card{grid-template-columns:130px minmax(0,1fr) auto}.review-card-photo{min-height:80px}.review-card-title{font-size:16px;padding:12px 10px 12px 12px}.review-card-body .score-number{margin-right:12px}.reviewed-grid .review-card-punch{padding:10px 12px}}
 @media only screen and (min-width:751px){#reviewed-straps{scroll-margin-top:60px}}
 
+/* 3-card strap row: whole card clickable via the title link, title fades on hover like review cards */
+.strap-row-3 .strap-name a::after{content:"";position:absolute;inset:0;z-index:1}
+.strap-row-3 .strap-name a{transition:opacity .25s}
+.strap-row-3 .strap-card:hover .strap-name a{opacity:0.8}
+.strap-row-3 .strap-badge{z-index:2}
+/* 2-card strap row: portrait 2:3 photo */
+.strap-row-2 .strap-photo{flex:0 0 38%;aspect-ratio:2/3;min-height:0}
+@media (max-width:560px){.strap-row-2 .strap-photo{flex:none;aspect-ratio:4/3}}
+/* Strap specs always sit at the bottom of the card */
+.strap-card .strap-specs{flex:none;margin-top:auto}

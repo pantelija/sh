@@ -10,7 +10,7 @@
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 	<link rel="manifest" href="/site.webmanifest">
 
-	<link rel="stylesheet" href="css/master.min.css?v=20261210">
+	<link rel="stylesheet" href="css/master.min.css?v=20261213">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<meta name="description" content="Rubber watch straps are a popular choice among watch enthusiasts because they are durable, stylish, and versatile." />
@@ -258,7 +258,7 @@
 
 	<section id="pricing">
 	<div class="pricing container">
-	<h2>What is the average price of a rubber strap?</h2>
+	<h2>Rubber strap prices</h2>
 	<p>The price of rubber watch straps can vary depending on the brand, style, and quality. Some rubber watch straps can be purchased for as little as $20 or $30, while others can cost several hundred dollars. <br><br>
 
 	In general, lower-priced rubber watch straps are made from synthetic rubber and may not be as long-lasting as higher-priced straps. Higher-priced rubber straps are often made from natural rubber and are designed to be more durable and of better quality.</p>
@@ -290,6 +290,15 @@
 
 	</section>
 	-->
+	<!-- Straps We Recommend: cards filled by js/strap-picks.js from data/straps.json -->
+	<section id="strap-picks" hidden>
+	<div class="container strap-picks">
+	<h2>Straps We Recommend</h2>
+	<p class="strap-picks-sub">A few rubber straps worth a look right now.</p>
+	<div data-strap-picks="rubber"></div>
+	</div>
+	</section>
+
 	<section id="reviewed-straps">
 	<div class="container strap-picks">
 	<h2>Straps We've Reviewed</h2>
@@ -2161,6 +2170,8 @@
 	<!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script> -->
 	<!-- <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script> -->
 	<script src="js/app.js"></script>
+	<script src="data/straps.js?v=20261213d" defer></script>
+	<script src="js/strap-picks.js?v=20261213d" defer></script>
 	
 	</body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>

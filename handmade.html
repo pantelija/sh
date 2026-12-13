@@ -10,7 +10,7 @@
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 	<link rel="manifest" href="/site.webmanifest">
 
-	<link rel="stylesheet" href="css/master.min.css?v=20261210">
+	<link rel="stylesheet" href="css/master.min.css?v=20261213">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<meta name="description" content="Handmade watch straps are typically made by skilled artisans who use traditional techniques and high-quality materials to create unique and one-of-a-kind watch straps." />
@@ -242,7 +242,7 @@
 
 	<section id="pricing">
 	<div class="pricing container">
-	<h2>What is the average price of a handmade strap?</h2>
+	<h2>The price of a handmade watch strap</h2>
 	<p>An entry point for handmade leather straps is $80. From there prices go up fairly quickly. <br><br> 
 
 	You are, on average, going to spend between $150 and $200. Some straps can cost several hundred dollars, especially if you need custom endlink fitting, unusual style or you would like your strap to be made from high-end leather or exotic skins.<br><br>
@@ -252,6 +252,15 @@
 	</section>
 
 
+
+	<!-- Straps We Recommend: cards filled by js/strap-picks.js from data/straps.json -->
+	<section id="strap-picks" hidden>
+	<div class="container strap-picks">
+	<h2>Straps We Recommend</h2>
+	<p class="strap-picks-sub">A few handmade straps worth a look right now.</p>
+	<div data-strap-picks="handmade"></div>
+	</div>
+	</section>
 
 	<section id="reviewed-straps">
 	<div class="container strap-picks">
@@ -1760,6 +1769,8 @@
 	<!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script> -->
 	<!-- <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script> -->
 	<script src="js/app.js"></script>
+	<script src="data/straps.js?v=20261213d" defer></script>
+	<script src="js/strap-picks.js?v=20261213d" defer></script>
 	
 	</body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>

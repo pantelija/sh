@@ -10,7 +10,7 @@
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 	<link rel="manifest" href="/site.webmanifest">
 
-	<link rel="stylesheet" href="css/master.min.css?v=20261210">
+	<link rel="stylesheet" href="css/master.min.css?v=20261213">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<meta name="description" content="Custom watch straps are a popular choice among watch enthusiasts because they are stylish, unique and designed to the individual preferences of the customer." />
@@ -35,7 +35,7 @@
         "name": "Why we love them?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "<p>We love them because they can be customized with different colors, patterns, or other design elements to suit our personal style.</p><ul><li>Made to the specifications</li><li>Customizable AF</li><li>Usually one-of-a-kind</li>	<li>Made from high-quality materials</li><li>Sometimes they are the only option for a replacement band</li></ul>"
+          "text": "<p>We love them because they can be customized with different colors, patterns, or other design elements to suit our personal style.</p><ul><li>Made to the specifications</li><li>Customizable AF</li><li>Usually one-of-a-kind</li>	<li>Made from high-quality materials</li><li>Sometimes the only replacement option</li></ul>"
         }
       }, {
         "@type": "Question",
@@ -232,7 +232,7 @@
 	<li>Customizable AF</li>
 	<li>Usually one-of-a-kind</li>
 	<li>Made from high-quality materials</li>
-	<li>Sometimes they are the only option for a replacement band</li>
+	<li>Sometimes the only replacement option</li>
 	</ul>
 
 		<br>
@@ -246,7 +246,7 @@
 
 	<section id="pricing">
 	<div class="pricing container">
-	<h2>What is the average price of a custom strap?</h2>
+	<h2>The price of a custom watch strap</h2>
 	<p>An entry point for custom leather straps is $60. <br><br>
 
 	Some straps can cost several hundred dollars, especially if you need custom endlink fitting, or you would like your strap to be made from top-grade material.
@@ -256,6 +256,15 @@
 	</div>
 	</section>
 
+
+	<!-- Straps We Recommend: cards filled by js/strap-picks.js from data/straps.json -->
+	<section id="strap-picks" hidden>
+	<div class="container strap-picks">
+	<h2>Straps We Recommend</h2>
+	<p class="strap-picks-sub">A few custom straps worth a look right now.</p>
+	<div data-strap-picks="custom"></div>
+	</div>
+	</section>
 
 	<section id="reviewed-straps">
 	<div class="container strap-picks">
@@ -1682,6 +1691,8 @@
 	<!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script> -->
 	<!-- <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script> -->
 	<script src="js/app.js"></script>
+	<script src="data/straps.js?v=20261213d" defer></script>
+	<script src="js/strap-picks.js?v=20261213d" defer></script>
 
 	</body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>
