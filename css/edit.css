@@ -1663,10 +1663,10 @@ span.highlight {
 .reviewed-grid .archive-wrapper,.reviewed-grid .archive-wrapper:first-child{margin-top:2rem}
 .review-card{position:relative;cursor:pointer;border-radius:8px;overflow:hidden;background:#fff;border:1px solid #eaedf1;box-shadow:0 .125rem .25rem rgba(0,0,0,.075);display:flex;flex-direction:row;align-items:center;transition:.25s}
 .review-card:hover{transform:translateY(-2px);box-shadow:0 .75rem .75rem .0375rem rgba(0,0,0,.075)}
-.review-card-photo{display:block;flex:0 0 180px;width:180px;height:120px;overflow:hidden}
+.review-card-photo{display:block;flex:0 0 210px;width:210px;height:140px;overflow:hidden}
 .review-card-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
 .review-card:hover .review-card-photo img{opacity:0.8}
-.review-card-body{display:flex;align-items:center;gap:20px;padding:12px 20px;min-width:0;flex:0 0 52%}
+.review-card-body{display:flex;align-items:center;gap:20px;padding:12px 20px;min-width:0;flex:0 0 46%}
 .review-card-body .score-number{flex:none;margin-right:0}
 .review-card-title{font-size:18px;font-weight:600;line-height:1.3;margin:0;color:#1d2d35}
 .review-card-title a{color:#1d2d35;text-decoration:none}
@@ -1685,6 +1685,7 @@ body.reviews-page{background:#F5F7FA}
 #review-filters .button{display:inline-block;padding:0.5em 1em;background:white;border:1px solid #c1cdde;color:#333;font-size:13px;font-family:inherit;cursor:pointer;margin-bottom:0.5rem;margin-right:0.5rem;border-radius:20px}
 #review-filters .button:hover{background-color:#f5f7fa}
 #review-filters .button:active,#review-filters .button.is-checked{background-color:#5970bd;color:white;border-color:#5970bd}
+@media only screen and (min-width:761px){#review-filters{padding:2rem 0}#review-filters .ui-group{display:flex;align-items:center;justify-content:flex-start;gap:1.5rem}#review-filters .ui-group h3{display:none}#review-filters .button-group{flex:0 1 auto;min-width:0;justify-content:flex-start;align-items:center;gap:.5rem}#review-filters .button{margin:0}}
 @media only screen and (max-width:499px){.review-filters-inner{padding:0 20px}}
 .all.reviews-list{width:100%;max-width:900px}
 .reviews-list .reviewed-grid{margin-top:2.5rem}
