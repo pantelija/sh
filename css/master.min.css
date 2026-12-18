@@ -66,7 +66,8 @@ a.showcase-link:hover{color:#396ac6}
 .zig-text{margin:2rem}
 .zig-text p{color:#333;margin-bottom:1rem;line-height:1.5}
 .zig-image img{width:100%;border-radius:54% 46% 55% 45% / 32% 67% 33% 68%}
-.z1{border-radius:54% 46% 55% 45% / 32% 67% 33% 68%;background-size:cover;width:422px}
+.z1{border-radius:54% 46% 55% 45% / 32% 67% 33% 68%;background-size:cover;width:460px;flex-shrink:0}
+@media only screen and (max-width:1000px){.z1{flex-shrink:1}}
 img.for-b-image{border-radius:0}
 .shipping-price{margin-top:1.5rem;border-top:1px solid #DADADA;border-bottom:1px solid #DADADA;display:inline-block;padding:1rem 0}
 .shipping-price p{margin-bottom:0}
