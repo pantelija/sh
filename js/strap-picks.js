@@ -119,6 +119,49 @@
     return { straps: chosen, paid: paid, show: show };
   }
 
+  // The same picks again, as a compact list under the category filters
+  // ("Our picks"). Skipped when the sidebar already holds an ad (.sidebar-banner).
+  function renderSidebar(picked, category) {
+    var filters = document.querySelector(".category-filters .filters");
+    if (!filters || document.querySelector(".category-filters .sidebar-banner")) return;
+    if (filters.querySelector(".sidebar-picks")) return;
+
+    var box = el("div", "sidebar-picks");
+    box.appendChild(el("p", "sp-label", "Our picks"));
+    picked.straps.forEach(function (strap) {
+      var isPaid = Boolean(picked.paid[strap.id]);
+      var item;
+      if (strap.url) {
+        item = el("a", "sp-item");
+        item.href = strap.url;
+        if (/^https?:\/\//.test(strap.url)) {
+          item.target = "_blank";
+          item.rel = isPaid ? "sponsored noopener" : "noopener nofollow";
+        }
+        item.setAttribute("data-lta-event", "category " + category + " sidebar pick " + (strap.brand || strap.name));
+      } else {
+        item = el("div", "sp-item");
+      }
+      var photo = el("span", "sp-photo");
+      var img = document.createElement("img");
+      img.src = strap.image;
+      img.alt = "";
+      img.loading = "lazy";
+      if (strap.focus) img.style.objectPosition = strap.focus;
+      img.onerror = function () { this.remove(); };
+      photo.appendChild(img);
+      item.appendChild(photo);
+
+      var text = el("span", "sp-text");
+      if (strap.brand) text.appendChild(el("span", "sp-brand", strap.brand));
+      text.appendChild(el("span", "sp-name", strap.name));
+      if (strap.price) text.appendChild(el("span", "sp-price", strap.price));
+      item.appendChild(text);
+      box.appendChild(item);
+    });
+    filters.appendChild(box);
+  }
+
   function render(container, data) {
     var category = container.getAttribute("data-strap-picks");
     var picked = pickStraps(data, category);
@@ -128,6 +171,7 @@
     picked.straps.forEach(function (strap) {
       container.appendChild(buildCard(strap, category, Boolean(picked.paid[strap.id])));
     });
+    renderSidebar(picked, category);
 
     var section = container.closest("section");
     if (section) {

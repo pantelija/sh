@@ -208,7 +208,6 @@
       "price": "$20",
       "shipsFrom": "Sweden",
       "categories": [
-        "pass-through",
         "single-pass",
         "velcro"
       ],
@@ -529,7 +528,6 @@
       "price": "Under $10",
       "shipsFrom": "Sweden",
       "categories": [
-        "pass-through",
         "ribbed-nylon"
       ],
       "focus": "",

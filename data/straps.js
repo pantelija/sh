@@ -209,7 +209,6 @@ window.STRAP_PICKS = {
       "price": "$20",
       "shipsFrom": "Sweden",
       "categories": [
-        "pass-through",
         "single-pass",
         "velcro"
       ],
@@ -530,7 +529,6 @@ window.STRAP_PICKS = {
       "price": "Under $10",
       "shipsFrom": "Sweden",
       "categories": [
-        "pass-through",
         "ribbed-nylon"
       ],
       "focus": "",
