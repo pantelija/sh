@@ -10,7 +10,7 @@ window.STRAP_PICKS = {
       "pool": 8
     },
     "deployant": {
-      "show": 2,
+      "show": 3,
       "pool": 5
     },
     "rubber": {
@@ -42,15 +42,15 @@ window.STRAP_PICKS = {
       "pool": 6
     },
     "sailcloth": {
-      "show": 2,
-      "pool": 5
+      "show": 3,
+      "pool": 6
     },
     "pigskin": {
       "show": 2,
       "pool": 4
     },
     "velcro": {
-      "show": 2,
+      "show": 3,
       "pool": 5
     },
     "elastic": {
@@ -95,7 +95,7 @@ window.STRAP_PICKS = {
     },
     "shell-cordovan": {
       "show": 3,
-      "pool": 5
+      "pool": 7
     },
     "suede": {
       "show": 2,
@@ -785,6 +785,346 @@ window.STRAP_PICKS = {
       "shipsFrom": "United States",
       "categories": [
         "perlon"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "veblenist-color-no-4-shell-cordovan-strap",
+      "brand": "Veblenist",
+      "name": "Color No. 4 Shell Cordovan Strap",
+      "punchline": "Horween shell cordovan in the classic Color No. 4, made in the USA.",
+      "url": "https://veblenist.com/products/color-no-4-shell-cordovan-watch-strap",
+      "image": "images/veblenist-color-no-4-shell-cordovan-strap.jpg",
+      "alt": "Color No. 4 Shell Cordovan Strap by Veblenist",
+      "price": "$145",
+      "shipsFrom": "United States",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "two-stitch-straps-whiskey-shell-cordovan-strap",
+      "brand": "Two Stitch Straps",
+      "name": "Whiskey Shell Cordovan Strap",
+      "punchline": "Full-stitch Horween shell cordovan in a warm whiskey tone, at a fair price.",
+      "url": "https://www.twostitchstraps.com/products/full-stitch-whiskey-shell-cordovan-leather-watch-strap",
+      "image": "images/two-stitch-whiskey-shell-cordovan-strap.jpg",
+      "alt": "Whiskey Shell Cordovan Strap by Two Stitch Straps",
+      "price": "€109",
+      "shipsFrom": "Serbia",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "g-l-c-straps-panerai-m5-brown-cordovan-strap",
+      "brand": "G.L.C Straps",
+      "name": "Panerai M5 Brown Cordovan Strap",
+      "punchline": "Italian-made Horween shell cordovan strap sized for 24mm Panerai watches.",
+      "url": "https://www.glcstraps.it/en/straps/collections/panerai-en/panerai-m5-brown-cordovan-strap/",
+      "image": "images/glc-panerai-m5-brown-cordovan-strap.webp",
+      "alt": "Panerai M5 Brown Cordovan Strap by G.L.C Straps",
+      "price": "€98",
+      "shipsFrom": "Italy",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "delugs-cognac-shell-cordovan-slim-strap",
+      "brand": "Delugs",
+      "name": "Cognac Shell Cordovan Slim Strap",
+      "punchline": "A slim, refined shell cordovan strap in rich cognac.",
+      "url": "https://delugs.com/products/cognac-shell-cordovan-leather-slim-watch-strap",
+      "image": "images/delugs-cognac-shell-cordovan-slim-strap.jpg",
+      "alt": "Cognac Shell Cordovan Slim Strap by Delugs",
+      "price": "$165",
+      "shipsFrom": "Singapore",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "threaded-leather-co-natural-shell-cordovan-hudson-strap",
+      "brand": "Threaded Leather Co",
+      "name": "Natural Shell Cordovan Hudson Strap",
+      "punchline": "Natural Horween shell cordovan, handmade in the USA.",
+      "url": "https://threadedleather.com/products/natural-shell-cordovan-natural-thread-hudson",
+      "image": "images/threaded-leather-natural-shell-cordovan-hudson-strap.jpg",
+      "alt": "Natural Shell Cordovan Hudson Strap by Threaded Leather Co",
+      "price": "$99",
+      "shipsFrom": "United States",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "watch-strap-heaven-40-s-style-shell-cordovan-strap-bourbon",
+      "brand": "Watch Strap Heaven",
+      "name": "40's Style Shell Cordovan Strap, Bourbon",
+      "punchline": "Vintage 40's style strap in bourbon Horween shell cordovan, handmade in Europe.",
+      "url": "https://www.watchstrapheaven.com/product/40s-style-horween-shell-cordovan-strap-bourbon",
+      "image": "images/watch-strap-heaven-bourbon-shell-cordovan-strap.jpg",
+      "alt": "40's Style Shell Cordovan Strap, Bourbon by Watch Strap Heaven",
+      "price": "€95",
+      "shipsFrom": "Slovakia",
+      "categories": [
+        "shell-cordovan"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "artem-straps-classic-navy-blue-sailcloth-strap",
+      "brand": "Artem Straps",
+      "name": "Classic Navy Blue Sailcloth Strap",
+      "punchline": "Durable sailcloth with clean white stitching, in navy blue.",
+      "url": "https://artemstraps.com/products/classic-navy-blue-sailcloth-watch-strap-with-white-stitching",
+      "image": "images/artem-navy-sailcloth-strap.jpg",
+      "alt": "Classic Navy Blue Sailcloth Strap by Artem Straps",
+      "price": "$112",
+      "shipsFrom": "Australia",
+      "categories": [
+        "sailcloth"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "anchor-straps-classic-sailcloth-strap-black",
+      "brand": "Anchor Straps Co.",
+      "name": "Classic Sailcloth Strap, Black",
+      "punchline": "A classic black sailcloth strap at a very friendly price.",
+      "url": "https://anchorstrapco.com/products/classic-sailcloth-strap-black-1",
+      "image": "images/anchor-classic-black-sailcloth-strap.jpg",
+      "alt": "Classic Sailcloth Strap, Black by Anchor Straps Co.",
+      "price": "$49",
+      "shipsFrom": "United States",
+      "categories": [
+        "sailcloth"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "anchor-straps-deployant-sailcloth-strap-deep-blue",
+      "brand": "Anchor Straps Co.",
+      "name": "Deployant Sailcloth Strap, Deep Blue",
+      "punchline": "Sailcloth strap built for a deployant clasp, in deep blue.",
+      "url": "https://anchorstrapco.com/products/deep-blue-deployant-sailcloth-strap",
+      "image": "images/anchor-deep-blue-deployant-sailcloth-strap.jpg",
+      "alt": "Deployant Sailcloth Strap, Deep Blue by Anchor Straps Co.",
+      "price": "$49",
+      "shipsFrom": "United States",
+      "categories": [
+        "deployant"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "anchor-straps-ranger-nylon-hook-and-loop-strap-green",
+      "brand": "Anchor Straps Co.",
+      "name": "Ranger Nylon Hook-and-Loop Strap, Green",
+      "punchline": "A modern take on the classic hook-and-loop strap, in ballistic nylon.",
+      "url": "https://anchorstrapco.com/products/ranger-nylon-green",
+      "image": "images/anchor-ranger-nylon-green-velcro-strap.jpg",
+      "alt": "Ranger Nylon Hook-and-Loop Strap, Green by Anchor Straps Co.",
+      "price": "$29",
+      "shipsFrom": "United States",
+      "categories": [
+        "velcro"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "watchgecko-atlas-sailcloth-strap-blue",
+      "brand": "WatchGecko",
+      "name": "Atlas Sailcloth Strap, Blue",
+      "punchline": "Classic sailcloth texture in a deep blue.",
+      "url": "https://www.watchgecko.com/products/atlas-sailcloth-strap-blue",
+      "image": "images/watchgecko-atlas-blue-sailcloth-strap.jpg",
+      "alt": "Atlas Sailcloth Strap, Blue by WatchGecko",
+      "price": "$107",
+      "shipsFrom": "United Kingdom",
+      "categories": [
+        "sailcloth"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "watchgecko-endurance-rubber-deployant-strap-captain-s-blue",
+      "brand": "WatchGecko",
+      "name": "Endurance Rubber Deployant Strap, Captain's Blue",
+      "punchline": "Rubber strap with a deployant clasp, in Captain's Blue.",
+      "url": "https://www.watchgecko.com/products/endurance-rubber-deployant-watch-strap-captains-blue",
+      "image": "images/watchgecko-endurance-blue-rubber-deployant-strap.jpg",
+      "alt": "Endurance Rubber Deployant Strap, Captain's Blue by WatchGecko",
+      "price": "$122",
+      "shipsFrom": "United Kingdom",
+      "categories": [
+        "deployant"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "opto-watch-rubberised-sailcloth-strap-brown",
+      "brand": "OPTO Watch Co.",
+      "name": "Rubberised Sailcloth Strap, Brown",
+      "punchline": "Sailcloth with a rubberised finish, in a soft brown.",
+      "url": "https://optowatchco.com/products/rubberised-sailcloth-strap-brown",
+      "image": "images/opto-rubberised-sailcloth-brown-strap.jpg",
+      "alt": "Rubberised Sailcloth Strap, Brown by OPTO Watch Co.",
+      "price": "AED 450",
+      "shipsFrom": "United Arab Emirates",
+      "categories": [
+        "sailcloth"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "watchbandit-premium-sailcloth-strap-khaki",
+      "brand": "Watchbandit",
+      "name": "Premium Sailcloth Strap, Khaki",
+      "punchline": "A premium sailcloth strap at a friendly price.",
+      "url": "https://watchbandit.com/products/premium-sailcloth-watch-strap-khaki-wb-original",
+      "image": "images/watchbandit-khaki-sailcloth-strap.jpg",
+      "alt": "Premium Sailcloth Strap, Khaki by Watchbandit",
+      "price": "€50",
+      "shipsFrom": "Germany",
+      "categories": [
+        "sailcloth"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "watches-of-espionage-glomar-explorer-hook-and-loop-strap",
+      "brand": "Watches of Espionage",
+      "name": "Glomar Explorer Hook and Loop Strap",
+      "punchline": "A rugged hook-and-loop strap from the Watches of Espionage team.",
+      "url": "https://www.watchesofespionage.com/products/glomar-explorer-hook-and-loop",
+      "image": "images/woe-glomar-explorer-hook-and-loop-strap.jpg",
+      "alt": "Glomar Explorer Hook and Loop Strap by Watches of Espionage",
+      "price": "$47",
+      "shipsFrom": "United States",
+      "categories": [
+        "velcro"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "straphabit-hook-and-loop-single-pass-strap",
+      "brand": "StrapHabit",
+      "name": "Hook and Loop Single Pass Strap",
+      "punchline": "A single-pass hook-and-loop strap that adjusts in seconds.",
+      "url": "https://straphabit.com/products/hook-and-loop-single-pass-watch-straps",
+      "image": "images/straphabit-hook-and-loop-single-pass-strap.jpg",
+      "alt": "Hook and Loop Single Pass Strap by StrapHabit",
+      "price": "$30",
+      "shipsFrom": "United States",
+      "categories": [
+        "velcro"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "uncle-straps-military-style-two-piece-velcro-strap-navy",
+      "brand": "Uncle Straps",
+      "name": "Military-Style Two-Piece Velcro Strap, Navy",
+      "punchline": "A military-style two-piece hook-and-loop strap for tool watches.",
+      "url": "https://unclestraps.com/products/navy-military-style-two-piece-velcro-straps-20-22mm",
+      "image": "images/uncle-straps-navy-military-velcro-strap.jpg",
+      "alt": "Military-Style Two-Piece Velcro Strap, Navy by Uncle Straps",
+      "price": "$26",
+      "shipsFrom": "United States",
+      "categories": [
+        "velcro"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "artem-straps-loop-less-hydroflex-strap-vulcan-clay",
+      "brand": "Artem Straps",
+      "name": "Loop-less HydroFlex Strap, Vulcan Clay",
+      "punchline": "Loop-less design made specifically for the deployant clasp.",
+      "url": "https://artemstraps.com/products/loop-less-hydroflex-vulcan-clay-edition-brown-strap-with-brown-stitching",
+      "image": "images/artem-loop-less-hydroflex-vulcan-clay-deployant-strap.jpg",
+      "alt": "Loop-less HydroFlex Strap, Vulcan Clay by Artem Straps",
+      "price": "$248",
+      "shipsFrom": "Australia",
+      "categories": [
+        "deployant"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "everest-bands-curved-end-rubber-deployant-strap-for-tudor-black-bay-58",
+      "brand": "Everest Bands",
+      "name": "Curved End Rubber Deployant Strap for Tudor Black Bay 58",
+      "punchline": "Curved-end rubber with a deployant clasp, made to fit the Tudor Black Bay 58.",
+      "url": "https://www.everestbands.com/products/curved-end-rubber-strap-for-tudor-black-bay-58-m79030-deployant",
+      "image": "images/everest-tudor-black-bay-58-deployant-rubber-strap.jpg",
+      "alt": "Curved End Rubber Deployant Strap for Tudor Black Bay 58 by Everest Bands",
+      "price": "$269",
+      "shipsFrom": "United States",
+      "categories": [
+        "deployant"
+      ],
+      "focus": "",
+      "badge": "",
+      "active": true
+    },
+    {
+      "id": "zic-zac-leather-dark-gray-crocodile-deployant-strap-for-omega",
+      "brand": "Zic Zac Leather",
+      "name": "Dark Gray Crocodile Deployant Strap for Omega",
+      "punchline": "Crocodile leather made for the Omega deployant clasp, custom made to order.",
+      "url": "https://ziczacleather.com/product/high-grade-dark-gray-crocodile-leather-deployment-strap-for-omega-custom-made-service-ct2572/",
+      "image": "images/zic-zac-dark-gray-crocodile-deployant-strap-omega.jpg",
+      "alt": "Dark Gray Crocodile Deployant Strap for Omega by Zic Zac Leather",
+      "price": "$99",
+      "shipsFrom": "Vietnam",
+      "categories": [
+        "deployant"
       ],
       "focus": "",
       "badge": "",

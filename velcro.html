@@ -246,6 +246,16 @@
 	</div>
 	</section>
 
+
+	<!-- Straps We Recommend: cards filled by js/strap-picks.js from data/straps.json -->
+	<section id="strap-picks" hidden>
+	<div class="container strap-picks">
+	<h2>Just pick one of these. You'll be happy.</h2>
+	<p class="strap-picks-sub">These are the straps we recommend without hesitation. We've either reviewed them ourselves or heard consistently good things about them in the watch communities we're part of.</p>
+	<div data-strap-picks="velcro"></div>
+	</div>
+	</section>
+
 	<section id="reviewed-straps">
 	<div class="container strap-picks">
 	<h2>Straps We've Reviewed</h2>
@@ -1022,6 +1032,8 @@
 	<script src="js/card-meta.js?v=20261220c"></script>
 	<script src="js/app.js"></script>
 
+		<script src="data/straps.js?v=20261222" defer></script>
+	<script src="js/strap-picks.js?v=20261220c" defer></script>
 	</body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>
 	</html>
