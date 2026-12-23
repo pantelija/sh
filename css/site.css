@@ -3232,7 +3232,7 @@ a.nav-bold-link {
 html.sh-search-open{overflow:hidden}
 .sh-search{position:fixed;inset:0;z-index:100;background:rgba(29,45,53,.45);display:flex;justify-content:center;align-items:flex-start;padding:8vh 16px 16px}
 .sh-search[hidden]{display:none}
-.sh-search-panel{width:100%;max-width:680px;max-height:84vh;display:flex;flex-direction:column;background:#fff;border-radius:16px;box-shadow:0 2rem 4rem rgba(0,0,0,.25);overflow:hidden}
+.sh-search-panel{width:100%;max-width:700px;max-height:84vh;display:flex;flex-direction:column;background:#fff;border-radius:16px;box-shadow:0 2rem 4rem rgba(0,0,0,.25);overflow:hidden}
 .sh-search-bar{display:flex;align-items:center;gap:12px;padding:0 14px 0 20px;border-bottom:1px solid #eaedf1;color:#7a8b97}
 .sh-search-bar input{flex:1;min-width:0;height:62px;border:0;outline:none;font:inherit;font-size:18px;color:#1d2d35;background:transparent}
 .sh-search-close{border:0;background:#F5F7FA;color:#4B606C;font:inherit;font-size:14px;padding:7px 12px;border-radius:8px;cursor:pointer}
@@ -3241,7 +3241,7 @@ html.sh-search-open{overflow:hidden}
 .sh-search-label span{color:#a0adb8;font-weight:400}
 .sh-search-count{margin:6px 8px 0;font-size:13px;color:#7a8b97}
 .sh-search-chips{display:flex;flex-wrap:wrap;gap:8px;padding:4px 8px}
-.sh-search-chips button{border:1px solid #eaedf1;background:#F5F7FA;color:#1d2d35;font:inherit;font-size:14px;padding:7px 14px;border-radius:20px;cursor:pointer}
+.sh-search-chips button{border:1px solid #eaedf1;background:#F5F7FA;color:#1d2d35;font:inherit;font-size:13px;padding:7px 14px;border-radius:20px;cursor:pointer}
 .sh-search-chips button:hover{background:#1d2d35;color:#fff;border-color:#1d2d35}
 a.sh-chip{border:1px solid #eaedf1;background:#fff;color:#1d2d35;font-size:14px;padding:6px 13px;border-radius:20px;text-decoration:none}
 a.sh-chip:hover{background:#1d2d35;color:#fff;border-color:#1d2d35}
