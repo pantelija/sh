@@ -10,7 +10,7 @@
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 	<link rel="manifest" href="/site.webmanifest">
 
-	<link rel="stylesheet" href="css/site.min.css?v=20261223b">
+	<link rel="stylesheet" href="css/site.min.css?v=20261230a">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<meta name="description" content="StrapHunter lists watch strap stores, features product reviews, and brings latest industry news and editorial content." />
@@ -150,7 +150,7 @@
 
 
 
-	<section id="home-hero">
+	<section id="home-hero" class="hero-left">
 	<div class="hero-container">
 	<h1>About Us</h1>
 	<p class="subheading">StrapHunter lists watch strap stores, features product reviews, and brings latest industry news and editorial content</p>
@@ -160,7 +160,7 @@
 
 
 
-	<section id="zigzag" class="white-bg border-top">
+	<section id="zigzag" class="white-bg">
 	<div class="zigzag container">
 	<div class="zig">
 	<div class="zig-text">
@@ -199,12 +199,12 @@
 
 
 
-	<section id="category-content">
-
-	<div class="all">
+	<section id="company-about" class="white-bg border-top">
+				<div class="company-about-wrap">
+				<div class="company-about-container">
 	
 	
-	<h2>This is not a catalog of all watch strap stores</h2>
+	<h2 id="not-a-catalog">This is not a catalog of every watch strap store in the world</h2>
 	
 	<p>The website now includes a comprehensive listing of watch band stores, curated by our editorial team. While we want to showcase as many stores as possible, we are committed to featuring only those that meet our criteria. </p>
 
@@ -226,7 +226,7 @@
 
 
 
-	<h2>No banners, pop-ups, affiliate links, paywalls, filler content...</h2>
+	<h2 id="no-banners">No banners, pop-ups, affiliate links, paywalls, filler content...</h2>
 	
 	<p>Like you, we also don't like ads. We don't like obstructive banners or pop-ups. We don't like when people are only recommending affiliate products or stores, instead of giving honest advice.</p>
 
@@ -251,7 +251,7 @@
 	<p>We want to be as transparent and open as possible. We don't keep secrets or hide content behind fancy marketing squeeze pages, subscription walls, or paid features. That's why we are linking to 650+ collections, or constantly updating the deals page. We believe an informed customer is our best customer.</p> 
 
 
-	<h2>We are opinionated and willing to stand for the right things</h2>
+	<h2 id="opinionated">We are opinionated and willing to stand for the right things</h2>
 
 	<p>For us, it is super important to showcase companies that are true innovators and have original designs rather than those that violate someone's intellectual property or copy designs. This is because supporting and promoting such companies can harm the original creators and discourage them from continuing to innovate. </p>
 
@@ -262,14 +262,21 @@
 	<p>Strap Hunter is an independent project, operated by Blueberry Digital Online, a registered business owned by me, Nenad Pantelic, based in Belgrade, Serbia. Registration number: 65800195.</p>
 	
 	<br><br>
+				</div>
+				<aside class="company-jump-links" aria-label="On this page">
+				<div class="company-jump-links-inner ui-group">
+					<h3>On this page</h3>
+					<div class="button-group">
+						<a class="button" href="#not-a-catalog">A curated list</a>
+						<a class="button" href="#no-banners">No banners or ads</a>
+						<a class="button" href="#opinionated">We are opinionated</a>
+					</div>
+				</div>
+				</aside>
+				</div>
+			</section>
 
-	
-
-	
-	</div>
-	</section>
-
-	<footer class="white-bg">
+	<footer class="white-bg border-top">
 	<div class="fl contact">
 	<a href="/">Home</a> <a href="about">About</a> <a href="for-businesses">For Businesses</a> <!--  --> <a href="privacy">Privacy</a> <a href="terms">Terms</a> <a href="disclaimer">Disclaimer</a> <a data-lta-event="footer instagram" href="https://www.instagram.com/straphunter/" rel="noopener nofollow" target="_blank">Instagram</a> <a href="contact">Contact</a>
 	</div>
@@ -281,6 +288,7 @@
 	<script src="js/app.js"></script>
 	
 	<script src="js/site-search.min.js?v=20261223b" defer></script>
+	<script src="js/company-jump.js?v=20261220" defer></script>
 </body>
 <script>"use strict";document.addEventListener("DOMContentLoaded", function(){function uncheckBox(){var checkbox=document.querySelector("#checkbox-toggle");var isChecked=checkbox.checked;if (isChecked){checkbox.checked=false;}}document.body.addEventListener("click", function(){uncheckBox();}); var checkboxToggle=document.querySelector("#checkbox-toggle"); var label=document.querySelector("label"); checkboxToggle.addEventListener("click", function(e){e.stopPropagation();}); label.addEventListener("click", function(e){e.stopPropagation();});});</script>
 	</html>

@@ -1,6 +1,7 @@
-/* Shows each store card's location and price range (from the card's filter classes and this page's filter labels) in the card bottom. */
+/* Shows each store card's location and price range (from the card's filter classes and this page's filter labels) in the card bottom.
+   Pages without a filter sidebar (no-fees) still get the location, from the COUNTRY list below. */
 (function(){
-  var aside=document.querySelector('.category-filters');if(!aside)return;
+  var aside=document.querySelector('.category-filters');
   /* Store country shown on the card (by company page slug). Filters still group by region (Europe, Asia...). */
   var COUNTRY={
     "zic-zac-leather":"Vietnam",
@@ -126,7 +127,7 @@
     "zuludiver":"UK"
   };
   var loc={},price={};
-  aside.querySelectorAll('[data-filter-group]').forEach(function(g){
+  if(aside)aside.querySelectorAll('[data-filter-group]').forEach(function(g){
     var isLoc=g.getAttribute('data-filter-group')==='color';
     g.querySelectorAll('[data-filter]').forEach(function(b){
       var f=b.getAttribute('data-filter');if(!f||f.charAt(0)!=='.')return;

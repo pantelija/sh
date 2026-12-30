@@ -132,7 +132,7 @@ h2 {
   margin-bottom: 1.7rem;
 }
 h1 {
-  font-size: 48px;
+  font-size: 35px;
   text-align: center;
 }
 :where(html:not(.tpl-article)) h2 {
@@ -344,10 +344,6 @@ a.country-nof-link {
 .photo-gallery img {
   width: 40%;
   padding: 10px;
-}
-#home-pills {
-  border-bottom: 4px dashed #e8eff7;
-  border-top: 4px dashed #e8eff7;
 }
 .pills-hero-wrapper {
   margin: 0 auto;
@@ -810,7 +806,6 @@ ul.lista.nolike li::before {
   text-align: center;
   padding: 2rem 15px;
   font-size: 14px;
-  border-top: 4px dashed #e8eff7;
 }
 :where(html.tpl-article) .fl a {
   margin-right: 10px;
@@ -1201,7 +1196,6 @@ ul.nav-sub-ul {
   text-align: center;
   padding: 2rem 15px;
   font-size: 14px;
-  border-top: 4px dashed #e8eff7;
 }
 :where(html:not(.tpl-article)) .fl a {
   margin-right: 10px;
@@ -1509,9 +1503,6 @@ progress::-webkit-progress-value {
     text-align: center;
     width: 80%;
   }
-  h1 {
-    font-size: 40px;
-  }
 }
 
 @media only screen and (max-width:750px) {
@@ -1620,7 +1611,6 @@ progress::-webkit-progress-value {
   }
   h1 {
     text-align: left;
-    font-size: 35px;
   }
   .company-hero-image {
     height: 60px;
@@ -2365,7 +2355,7 @@ body.reviews-page {
   padding: 2rem 0 1.75rem;
 }
 .review-filters-inner {
-  max-width: 900px;
+  max-width: 950px;
   margin: 0 auto;
   padding: 0 30px;
 }
@@ -2428,7 +2418,7 @@ body.reviews-page {
   }
 }
 
-@media only screen and (max-width:499px) {
+@media only screen and (max-width:750px) {
   .review-filters-inner {
     padding: 0 20px;
   }
@@ -2436,7 +2426,7 @@ body.reviews-page {
 
 .all.reviews-list {
   width: 100%;
-  max-width: 900px;
+  max-width: 950px;
 }
 .reviews-list .reviewed-grid {
   margin-top: 2.5rem;
@@ -3274,3 +3264,100 @@ a.sh-r img.sh-logo{object-fit:contain;background:#fff;border:1px solid #eaedf1;p
   table.review-score td:first-child{white-space:nowrap;width:1%}
   table.review-score progress{width:100%;max-width:250px}
 }
+
+/* H1 on hero pages (categories, stores, countries, blog archive, About, Reviews listing): 35px, 30px on phones up to 480px, 27px up to 360px.
+   Article pages keep 32px from .all h1; the homepage sets its own sizes in tools/home.css. */
+@media only screen and (max-width:480px){h1{font-size:30px}}
+@media only screen and (max-width:360px){h1{font-size:27px}}
+
+/* Left-aligned hero (category pages, blog archive, Reviews listing): the hero text starts on the same line as the content below.
+   Mark the page with <section id="home-hero" class="hero-left">. Default width = the 950px sections (category pages);
+   hero-w620 = the narrow text column (the 21mm / bronze category pages) */
+#home-hero.hero-left .hero-container{width:100%;max-width:950px;margin:0 auto;padding:4rem 30px 3rem;text-align:left}
+#home-hero.hero-left.hero-w620 .hero-container{max-width:620px}
+#home-hero.hero-left h1{text-align:left;margin-left:0;margin-right:0}
+#home-hero.hero-left .subheading{text-align:left;margin-left:0;margin-right:0;width:auto;max-width:800px}
+#home-hero.hero-left span.category-jump a{padding-top:3px;padding-bottom:3px}
+@media only screen and (max-width:750px){
+  #home-hero.hero-left .hero-container{padding-left:20px;padding-right:20px}
+}
+/* hero-pad: a centered hero with the same top/bottom padding as hero-left (404 page) */
+#home-hero.hero-pad .hero-container{padding-top:4rem;padding-bottom:3rem}
+@media only screen and (max-width:600px){
+  #home-hero.hero-left .hero-container{padding:3rem 20px 2rem}
+  #home-hero.hero-pad .hero-container{padding-top:3rem;padding-bottom:2rem}
+}
+
+/* Country pages: the category layout, with an "On this page" box (js/company-jump.js) in the right column instead of filters.
+   hero-w620-sm: from 820px down the store list is a centered 620px column, so the hero follows it. */
+#category-content .rec-tier[id],#category-content .tier-title[id]{scroll-margin-top:90px}
+.country-punchline{font-size:14px;margin-bottom:2rem;text-align:center}
+@media only screen and (max-width:820px){
+  .category-filters.company-jump-links{padding:0}
+  #home-hero.hero-left.hero-w620-sm .hero-container{max-width:620px}
+  #pricing.band-w620-sm .pricing{max-width:620px;margin-left:auto;margin-right:auto}
+  #category-content .rec-tier[id],#category-content .tier-title[id]{scroll-margin-top:70px}
+}
+
+
+/* all.html dark band: one column, "Looking for a store near you?" with country links */
+#pricing.band-all .pricing{flex-direction:column;align-items:flex-start;justify-content:flex-start}
+#pricing.band-all .band-countries{width:100%;margin:0;color:#abbcd5;line-height:1.5}
+#pricing.band-all .band-links{font-size:15px;font-weight:normal}
+#pricing.band-all .band-countries a{white-space:nowrap;color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.4)}
+#pricing.band-all .band-countries a:hover{text-decoration-color:#fff}
+
+/* all.html: "Browse by strap type" in the right column, links styled like the filter buttons */
+.category-filters .types-label{margin-top:28px}
+.strap-types ul.type-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:row;flex-wrap:wrap}
+.strap-types ul.type-links li{margin:0;padding:0}
+.filters .strap-types ul.type-links a{display:inline-block;padding:.5em 1em;background:#fff;border:1px solid #c1cdde;color:#333;font-size:13px;line-height:inherit;margin:0 4px .5rem 0;border-radius:20px;text-align:center;text-decoration:none}
+.filters .strap-types ul.type-links a:hover{background-color:#f5f7fa}
+.filters .strap-types ul.type-links a:active{background-color:#5970bd;color:#fff}
+@media only screen and (max-width:820px){.category-filters .types-label,.category-filters .strap-types{width:100%}.category-filters .types-label{margin-top:20px}}
+
+/* reviews.html dark band: one sentence, one column */
+#pricing.band-note .pricing{flex-direction:column;align-items:flex-start;justify-content:flex-start}
+#pricing.band-note .pricing p{width:100%;max-width:800px;margin:0;color:#abbcd5;line-height:1.5;font-size:16px}
+
+/* Blog archive pages (blog, blog-2023/2024/2025): article list in the 950px content container */
+.all.blog-list{width:100%;max-width:950px}
+
+
+/* blog.html: each article as a card (border, 8px radius, shadow and hover like the blog cards on index.html); photo left, title and date right */
+.blog-cards .archive-wrapper:has(.archive-image){margin-top:4rem;align-items:stretch;background:#fff;border-radius:8px;overflow:hidden;transition:.25s}
+.blog-cards .archive-wrapper:has(.archive-image):first-child{margin-top:4rem}
+.blog-cards .archive-wrapper:has(.archive-image):hover{transform:translateY(-2px)}
+.blog-cards .archive-image{position:relative;flex:0 0 40%;width:40%;aspect-ratio:3/2;padding:0;background:#e8eff7}
+.blog-cards .archive-image a{position:absolute;inset:0;display:block}
+.blog-cards .archive-image img{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.blog-cards .archive-wrapper:hover .archive-image img{opacity:.8}
+.blog-cards .archive-text h3 a{transition:opacity .25s}
+.blog-cards .archive-wrapper:hover .archive-text h3 a{opacity:.8}
+.blog-cards .archive-wrapper a:hover{opacity:1}
+.blog-cards .archive-text{flex:1;width:auto;padding:0 0 0 24px}
+.blog-cards .archive-text p{margin-bottom:0}
+.blog-cards .archive-wrapper:has(.archive-image)+.archive-wrapper:not(:has(.archive-image)){margin-top:3rem}
+@media only screen and (max-width:560px){
+  .blog-cards .archive-wrapper:has(.archive-image){margin-top:2rem}
+  .blog-cards .archive-wrapper:has(.archive-image):first-child{margin-top:2rem}
+  .blog-cards .archive-text{padding:0 0 0 14px}
+  .blog-cards .archive-text h3{margin-bottom:.5rem}
+}
+
+/* blog.html: two columns, blog cards (600px) left, archive links right */
+.blog-wrap{display:grid;grid-template-columns:minmax(0,600px) minmax(200px,1fr);gap:40px;max-width:950px;margin:0 auto;padding:0 30px}
+.blog-wrap .all.blog-list{width:auto;max-width:none;margin:0;padding:0;min-height:0}
+.blog-sidebar{padding-top:4rem}
+/* pill links, styled like the filter buttons (strap types on all.html) */
+ul.pill-links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap}
+ul.pill-links li{margin:0;padding:0}
+ul.pill-links a{display:inline-block;padding:.5em 1em;background:#fff;border:1px solid #c1cdde;color:#333;font-size:13px;line-height:inherit;margin:0 4px .5rem 0;border-radius:20px;text-decoration:none}
+ul.pill-links a:hover{background-color:#f5f7fa}
+.blog-sidebar ul.pill-links+.filters-label{margin-top:24px}
+ul.pill-links a:active{background-color:#5970bd;border-color:#5970bd;color:#fff}
+@media only screen and (max-width:820px){
+  .blog-wrap{grid-template-columns:minmax(0,1fr);gap:0}
+  .blog-sidebar{padding:3rem 0 1rem}
+}
+@media only screen and (max-width:750px){.blog-wrap{padding:0 20px}}

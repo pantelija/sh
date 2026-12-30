@@ -2,7 +2,7 @@
    Loads js/minisearch.min.js and data/search.json only on first open. */
 (function () {
   "use strict";
-  var INDEX_V = "idx-567148d1"; /* set by tools/build-search.py to a hash of data/search.js */
+  var INDEX_V = "idx-cd35809e"; /* set by tools/build-search.py to a hash of data/search.js */
   var LIB = "js/minisearch.min.js?v=7.3.0";
   var SYN = {"speedy": "speedmaster", "seamaster": "omega", "speedmaster": "omega", "sub": "submariner", "bb58": "black bay",
     "hook": "velcro", "loop": "velcro", "croc": "crocodile", "gator": "alligator", "horween": "chromexcel",
