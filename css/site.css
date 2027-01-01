@@ -3325,7 +3325,7 @@ a.sh-r img.sh-logo{object-fit:contain;background:#fff;border:1px solid #eaedf1;p
 
 
 /* blog.html: each article as a card (border, 8px radius, shadow and hover like the blog cards on index.html); photo left, title and date right */
-.blog-cards .archive-wrapper:has(.archive-image){margin-top:4rem;align-items:stretch;background:#fff;border-radius:8px;overflow:hidden;transition:.25s}
+.blog-cards .archive-wrapper:has(.archive-image){margin-top:4rem;align-items:stretch;background:#fff;overflow:hidden;transition:.25s}
 .blog-cards .archive-wrapper:has(.archive-image):first-child{margin-top:4rem}
 .blog-cards .archive-wrapper:has(.archive-image):hover{transform:translateY(-2px)}
 .blog-cards .archive-image{position:relative;flex:0 0 40%;width:40%;aspect-ratio:3/2;padding:0;background:#e8eff7}
